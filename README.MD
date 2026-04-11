@@ -37,7 +37,7 @@ The AI identified that the most "dangerous" permissions used by Malwares in the 
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/android-malware-ai.git](https://github.com/your-username/android-malware-ai.git)
+   git clone [https://github.com/eriklegramante/Android-Threat-Scanner.git]
 
 2. **Install dependencies:**
    ```bash
@@ -49,7 +49,7 @@ The AI identified that the most "dangerous" permissions used by Malwares in the 
 
 ## 📈 Model Performance
 
- **Model                Accuracy    False Negatives (Missed Threats)**
+ Model                Accuracy    False Negatives (Missed Threats)
  Decision Tree          96%         124
  Random Forest          97%         102
 
